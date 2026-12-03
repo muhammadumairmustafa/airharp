@@ -1,0 +1,10 @@
+dist
+node_modules
+coverage
+package-lock.json
+public/models
+public/wasm
+antigravity
+docs
+GEMINI.md
+README.md

@@ -1,0 +1,77 @@
+:root {
+  /* Color palette — Graphite performance space */
+  --bg-canvas: #0c0e12;
+  --bg-surface: #12151c;
+  --bg-elevated: #181c25;
+  --bg-interactive: #1e232e;
+  --bg-interactive-hover: #252b38;
+
+  /* Borders */
+  --border-subtle: rgba(232, 238, 247, 0.08);
+  --border-default: rgba(232, 238, 247, 0.14);
+  --border-strong: rgba(232, 238, 247, 0.24);
+
+  /* Text */
+  --text-primary: #eef2f7;
+  --text-secondary: #9da8b8;
+  --text-muted: #6c7788;
+
+  /* Instrument accents */
+  --accent-cyan: #36d9f5;
+  --accent-cyan-soft: rgba(54, 217, 245, 0.14);
+  --accent-cyan-border: rgba(54, 217, 245, 0.36);
+
+  --accent-violet: #8c7dff;
+  --accent-violet-soft: rgba(140, 125, 255, 0.14);
+
+  --accent-amber: #eab04d;
+  --accent-amber-soft: rgba(234, 176, 77, 0.14);
+
+  --status-ok: #42d48f;
+  --status-ok-soft: rgba(66, 212, 143, 0.14);
+  --status-danger: #ee6c6c;
+  --status-danger-soft: rgba(238, 108, 108, 0.14);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 2rem;
+  --text-hero: clamp(2.5rem, 5vw, 4.25rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  /* Shadows & elevation */
+  --shadow-panel: 0 20px 50px rgba(4, 6, 10, 0.6);
+  --shadow-control: 0 6px 18px rgba(4, 6, 10, 0.35);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 140ms;
+  --duration-medium: 240ms;
+
+  color-scheme: dark;
+}
